@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Alexis 💙</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Dancing Script', cursive;
+      background: linear-gradient(135deg, #1e3c72, #6a0572);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    section { padding: 60px 20px; }
+
+    h1, h2 { color: #ffd6f5; }
+
+    p {
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.7;
+      font-size: 1.1rem;
+    }
+
+    .decor { font-size: 2rem; margin-bottom: 20px; }
+
+    .frase {
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+      padding: 20px;
+      margin: 15px auto;
+      max-width: 700px;
+    }
+
+    .playlist a {
+      display: block;
+      color: #ffd6f5;
+      margin: 10px 0;
+      text-decoration: none;
+    }
+
+    .playlist a:hover { text-decoration: underline; }
+
+    .countdown {
+      font-size: 1.4rem;
+      margin-top: 20px;
+      color: #ffccff;
+    }
+
+    .sorpresa {
+      background: rgba(0,0,0,0.25);
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    button {
+      background: #ffd6f5;
+      color: #4b145b;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    button:hover { background: #ffbde6; }
+
+    .mensaje-secreto {
+      display: none;
+      margin-top: 30px;
+      font-size: 1.2rem;
+      color: #ffffff;
+    }
+
+    footer {
+      padding: 40px;
+      font-size: 0.9rem;
+      color: #e0cce8;
+    }
+
+    /* Estrellitas */
+    .star {
+      position: fixed;
+      top: -10px;
+      color: #ffd6f5;
+      font-size: 12px;
+      animation: caer linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes caer {
+      to { transform: translateY(110vh); opacity: 0; }
+    }
+
+    /* Luna flotante */
+    .luna {
+      position: fixed;
+      bottom: 80px;
+      right: 20px;
+      font-size: 60px;
+      cursor: pointer;
+      animation: flotar 3s ease-in-out infinite;
+      z-index: 10;
+    }
+
+    @keyframes flotar {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0); }
+    }
+
+    /* Mensaje de la luna */
+    .mensaje-luna {
+      display: none;
+      position: fixed;
+      bottom: 160px;
+      right: 20px;
+      background: rgba(0,0,0,0.6);
+      color: #ffd6f5;
+      padding: 15px 20px;
+      border-radius: 15px;
+      font-size: 1rem;
+      max-width: 220px;
+      animation: aparecer 0.5s ease;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes subir {
+      from { opacity: 1; transform: translateY(0) scale(1); }
+      to { opacity: 0; transform: translateY(-80px) scale(1.5); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- PORTADA -->
+  <section>
+    <div class="decor">🌙✨💙</div>
+    <h1>Para Alexis</h1>
+    <p>Esta página existe porque la distancia no puede con lo que siento por ti.</p>
+  </section>
+
+  <!-- FRASES DE ÉL -->
+  <section>
+    <h2>Frases tuyas que se me quedaron en el corazón 💭</h2>
+    <div class="frase">🍰 <strong>“Mi pastelito de yuca”</strong> — absurdo, perfecto, inolvidable.</div>
+    <div class="frase">📸 <strong>“A mí me vibra todo cuando me envías fotos de ti”</strong></div>
+    <div class="frase">🌍 <strong>“Llégate para conquistar el mundo, mi amor”</strong></div>
+    <div class="frase">👑 <strong>“Mi querida princesa, que el sueño te envuelva…”</strong></div>
+    <div class="frase">🌊 <strong>“Incluso si te estás hundiendo, iría a buscarte y salvarte”</strong></div>
+  </section>
+
+  <!-- CARTA -->
+  <section>
+    <h2>Una carta para ti 💌</h2>
+    <p>
+      Quisiera decirte tantas cosas y llenarte de todo el amor que me has hecho sentir...
+      <br><br>
+      Te admiro tanto y me encantas al igual que lo hago con la luna, me haces sentir calor igual que el sol.
+      <br><br>
+      Gracias por existir y llegar a mi vida de una forma tan única.
+      <br><br>
+      <strong>Te amo chikistrikis 💙</strong>
+    </p>
+  </section>
+
+  <!-- PLAYLIST -->
+  <section class="playlist">
+    <h2>Nuestra playlist 🎶</h2>
+    <a href="https://youtu.be/i4UfRGh8hYo" target="_blank">🎵 Canción 1</a>
+    <a href="https://youtu.be/2rvEO8PhtjQ" target="_blank">🎵 Canción 2</a>
+    <a href="https://open.spotify.com/track/0xv6NzfBHZhbZ5MWLzdh3T" target="_blank">🎵 Canción 3</a>
+    <a href="https://open.spotify.com/track/1b8V0hvwAP8dO4xxrvvoXK" target="_blank">🎵 Canción 4</a>
+    <a href="https://youtu.be/ILjCFiPo5lA" target="_blank">🎵 Canción 5</a>
+    <a href="https://open.spotify.com/track/3J8zlBElo97VLMiLfufyR8" target="_blank">🎵 Canción 6</a>
+    <a href="https://open.spotify.com/album/5JZJDct3WLX67mhEfJOJiZ" target="_blank">🎵 Álbum especial</a>
+  </section>
+
+  <!-- CUENTA REGRESIVA POÉTICA -->
+  <section>
+    <h2>⏳ La sorpresa más esperada</h2>
+    <div class="countdown">
+      El universo ya lo sabe, yo también…<br>
+      solo falta que el tiempo se ponga de acuerdo 💫
+    </div>
+  </section>
+
+  <!-- CAJA SORPRESA -->
+  <section>
+    <div class="sorpresa">
+      <h2>🔔 Solo cuando estemos juntos</h2>
+      <p>Este botón no es para ahora.</p>
+      <button onclick="mostrarMensaje()">Haz clic cuando estemos juntos</button>
+      <div class="mensaje-secreto" id="mensaje">
+        💙 Si estás leyendo esto a mi lado,<br>
+        significa que todo lo que soñamos…<br>
+        <strong>se hizo real.</strong> 🌙✨
+      </div>
+    </div>
+  </section>
+
+  <!-- LUNA Y MENSAJE -->
+  <div class="luna" onclick="mostrarLuna()">🌙</div>
+  <div class="mensaje-luna" id="mensajeLuna">Te amo 💙</div>
+
+  <!-- MÚSICA -->
+  <div style="margin:40px;">
+    <audio id="musica" loop>
+      <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_2c7d0c6b26.mp3" type="audio/mpeg">
+    </audio>
+    <button onclick="document.getElementById('musica').play()">🎵 Reproducir música</button>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    const mensajesLuna = [
+      "Te amo 💙",
+      "Siempre pienso en ti 🌙",
+      "Eres mi sol en días nublados ☀️",
+      "No puedo esperar a abrazarte 🤗",
+      "Cada día contigo es mágico ✨",
+      "Mi corazón es tuyo ❤️",
+      "A tu lado todo es mejor 💫"
+    ];
+
+    function mostrarMensaje() {
+      document.getElementById("mensaje").style.display = "block";
+    }
+
+    function mostrarLuna() {
+      const mensaje = document.getElementById("mensajeLuna");
+      const luna = document.querySelector(".luna");
+
+      luna.style.filter = "drop-shadow(0 0 15px #ffd6f5)";
+      luna.style.transform = "scale(1.2)";
+
+      const texto = mensajesLuna[Math.floor(Math.random() * mensajesLuna.length)];
+      mensaje.innerHTML = texto;
+      mensaje.style.display = "block";
+
+      for (let i = 0; i < 8; i++) { crearCorazon(); }
+
+      setTimeout(() => {
+        mensaje.style.display = "none";
+        luna.style.filter = "none";
+        luna.style.transform = "scale(1)";
+      }, 4000);
+    }
+
+    function crearEstrella() {
+      const star = document.createElement("div");
+      star.classList.add("star");
+      star.innerHTML = "✨";
+      star.style.left = Math.random() * 100 + "vw";
+      star.style.animationDuration = (Math.random() * 3 + 2) + "s";
+      document.body.appendChild(star);
+
+      setTimeout(() => { star.remove(); }, 5000);
+    }
+
+    function crearCorazon() {
+      const corazon = document.createElement("div");
+      corazon.innerHTML = "💖";
+      corazon.style.position = "fixed";
+      corazon.style.right = "40px";
+      corazon.style.bottom = "120px";
+      corazon.style.fontSize = "20px";
+      corazon.style.animation = "subir 2s ease-out forwards";
+      document.body.appendChild(corazon);
+
+      setTimeout(() => { corazon.remove(); }, 2000);
+    }
+
+    setInterval(crearEstrella, 300);
+  </script>
+
+</body>
+</html>
